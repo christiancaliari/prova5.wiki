@@ -1,6 +1,6 @@
-* Home 
-* Installazione
+* [[Home]] 
+* [[Installazione]]
 
-** Prima di iniziare 
-** Primo metodo
-** Secondo Metodo
+  * [[Prima di iniziare]]
+  * [[Primo metodo]]
+  * [[Secondo Metodo]]
